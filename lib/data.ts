@@ -1,0 +1,78 @@
+export const JOBS = [
+  {
+    tab: "Mahaguru", title: "Business Operations & Management Platform", label: "Platform", client: "Mahaguru", duration: "Jun 2024 – Dec 2026",
+    stack: ["Next.js", "Node.js", "Python", "REST APIs", "PostgreSQL"],
+    summary: "Enterprise platform logic centralizing internal workflows and client service operations.",
+    points: [
+      "Architected and implemented scalable business applications, translating operational requirements into robust solutions for enterprise workflows, client services, and digital operations.",
+      "Integrated AI-driven automation and autonomous agent capabilities to optimize operational reporting, streamline workflows, and enhance customer support processes.",
+      "Designed and developed secure API architectures, role-based access control (RBAC), and backend services to ensure reliable, secure, and efficient system operations.",
+      "Engineered interactive dashboards and centralized management interfaces, providing real-time insights into business activities, order processing, fulfillment, and operational performance.",
+      "Delivered a comprehensive music academy platform incorporating course discovery, student enrollment, content management, and integrated e-commerce functionality.",
+    ],
+  },
+  {
+    tab: "JICA", title: "Water Supply and Distribution Management System", label: "Client", client: "JICA (Japan International Cooperation Agency)", duration: "Dec 2023 – Apr 2024",
+    stack: ["Laravel", "PHP", "REST APIs", "MySQL"],
+    summary: "Monitoring and reporting for water distribution operations and infrastructure.",
+    points: [
+      "Developed a centralized monitoring and reporting architecture for tracking water distribution operations, multi-tenant metrics, and infrastructure performance.",
+      "Managed large-scale operational datasets (flow volume, energy consumption) and automated custom reporting workflows for data-driven resource planning.",
+      "Designed interactive dashboards and real-time visualization interfaces to track operational metrics, system alerts, and infrastructure health.",
+      "Engineered backend data integration pipelines to ensure reliable database synchronization and error handling.",
+    ],
+  },
+];
+export const PROJECTS: { title: string; category: string; desc: string; tags: string[]; repo: string; demo?: string; image: string }[] = [
+  {
+    title: "Verlisse",
+    category: "Retail Analytics",
+    desc: "Boutique retail and finance analytics. Sales, inventory, customers and profit in one dashboard, with revenue, expenses and channel performance.",
+    tags: ["Retail", "Finance", "Analytics"],
+    repo: "https://github.com/Prafulla013/verlisse",
+    image: "/projects/verlisse.webp",
+  },
+  {
+    title: "Enterprise 360 Nepal",
+    category: "Business Intelligence",
+    desc: "A business intelligence view of Nepal. Retention, cohorts, forecasts and branch performance on an interactive map.",
+    tags: ["Dashboards", "Forecasting", "Maps"],
+    repo: "https://github.com/Prafulla013/Enterprise_360_Nepal",
+    image: "/projects/enterprise-360-nepal.webp",
+  },
+  {
+    title: "BrakeBuy",
+    category: "Personal Finance",
+    desc: "Check what things cost in work hours. Wait before you buy, and keep the money when you skip it.",
+    tags: ["Personal finance", "Work-hours budget", "Vault savings"],
+    repo: "https://github.com/Prafulla013/brakebuy",
+    demo: "https://brakebuy.vercel.app",
+    image: "/projects/brakebuy.webp",
+  },
+  {
+    title: "Outset",
+    category: "Productivity",
+    desc: "Craft a resume that stands out. An interactive builder with instant PDF export and ATS-ready templates.",
+    tags: ["Resume builder", "PDF export", "ATS-ready"],
+    repo: "https://github.com/Prafulla013/outset/tree/main/outset",
+    demo: "https://outset-cv.vercel.app/",
+    image: "/projects/outset.webp",
+  },
+  {
+    title: "Meisight",
+    category: "Security",
+    desc: "Link security and scam detection. Checks an address for scam signals and the site behind it for security gaps.",
+    tags: ["Security", "Scam detection", "Link scanner"],
+    repo: "https://github.com/Prafulla013/Meisight",
+    image: "/projects/meisight.webp",
+  },
+  {
+    title: "Midflow",
+    category: "Utilities",
+    desc: "Tools for the file jobs you keep putting off. Edit, merge and compress PDFs, convert files, and work with images, audio, video and translation.",
+    tags: ["PDF", "Image", "Audio · Video"],
+    repo: "https://github.com/Prafulla013/midflow",
+    demo: "https://midflow-tools.vercel.app/",
+    image: "/projects/midflow.webp",
+  },
+];
